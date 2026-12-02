@@ -1,0 +1,22 @@
+name: Task
+description: Manual task (prefer Task Agent decomposition from an approved Story)
+title: "[Task] "
+labels: ["task", "type-task"]
+body:
+  - type: input
+    id: parent
+    attributes:
+      label: Parent story number
+      placeholder: "12"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+    validations:
+      required: true
+  - type: textarea
+    id: ac
+    attributes:
+      label: Acceptance criteria
