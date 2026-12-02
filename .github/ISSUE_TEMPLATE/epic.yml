@@ -1,0 +1,23 @@
+name: Epic / Idea
+description: Start an AI SDLC epic (Story Agent intake)
+title: "[Epic] "
+labels: ["requirement", "epic"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: Rough problem statement — Story Agent will expand this.
+      placeholder: Users struggle to…
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Figma, docs, screenshots
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: ["p1", "p2", "p3", "p0"]
