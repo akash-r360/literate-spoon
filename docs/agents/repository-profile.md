@@ -1,7 +1,7 @@
 # Repository profile — akash-r360/literate-spoon
 
 - Branch: `main`
-- Fingerprint: `576a1836feb789ec…`
+- Fingerprint: `a104b2255a7dd08d…`
 - Languages: TypeScript
 - Frameworks: (none)
 - Manifests: (none)
@@ -38,3 +38,5 @@ Languages: TypeScript. Frameworks: none detected. Manifests: none
 - `.sdlc/templates/task_issue.md`
 - `.github/ISSUE_TEMPLATE/epic.yml`
 - `.github/ISSUE_TEMPLATE/task.yml`
+- `docs/stories/3-add-a-simple-health-endpoint-and-readme.md`
+- `docs/stories/4-add-a-simple-health-endpoint-and-readme.md`
