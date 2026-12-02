@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "title": "[Epic]  Create a Node JS Project",
+  "summary": "UX/UI design for parent #6: [Epic]  Create a Node JS Project",
+  "tokens": {
+    "--color-bg": "#0f1419",
+    "--color-surface": "#1a222c",
+    "--color-text": "#e8eef4",
+    "--color-muted": "#9aa8b5",
+    "--color-accent": "#3d9a6a",
+    "--space-4": "16px",
+    "--space-6": "40px",
+    "--font-display": "\"Source Serif 4\", Georgia, serif",
+    "--font-body": "\"IBM Plex Sans\", system-ui, sans-serif"
+  },
+  "pages": [
+    "Flows",
+    "Wireframes",
+    "UI",
+    "Components",
+    "States",
+    "Responsive"
+  ],
+  "frames": [
+    {
+      "id": "ui-primary",
+      "name": "Primary screen",
+      "page": "UI",
+      "width": 1280,
+      "height": 800,
+      "description": "[paiecc:planning] Produce a coding-ready UX/UI design for:\n\n[Story] [Epic]  Create a Node JS Project\n\nParent: #6\n\nInclude layout hierarchy, components, tokens, states, interactions, a11y, and a Figma-ready design-spec (HTML only as fallback).",
+      "elements": [
+        {
+          "type": "text",
+          "name": "Brand",
+          "x": 40,
+          "y": 32,
+          "text": "PAIECC",
+          "fill": "#e8eef4"
+        },
+        {
+          "type": "text",
+          "name": "Headline",
+          "x": 40,
+          "y": 120,
+          "text": "[Epic]  Create a Node JS Project",
+          "fill": "#e8eef4"
+        },
+        {
+          "type": "button",
+          "name": "Primary CTA",
+          "x": 40,
+          "y": 220,
+          "width": 160,
+          "height": 44,
+          "text": "Primary action",
+          "fill": "#3d9a6a"
+        }
+      ]
+    },
+    {
+      "id": "state-empty",
+      "name": "Empty state",
+      "page": "States",
+      "width": 1280,
+      "height": 800,
+      "description": "Empty / zero-data state"
+    },
+    {
+      "id": "responsive-mobile",
+      "name": "Mobile (<640px)",
+      "page": "Responsive",
+      "width": 390,
+      "height": 844,
+      "description": "Stacked CTA group; reduced padding"
+    }
+  ],
+  "notes": "# Design: [Epic]  Create a Node JS Project\n\nParent: #6\nDesign issue: #7\n\n## Goal\n[paiecc:planning] Produce a coding-ready UX/UI design for:\n\n[Story] [Epic]  Create a Node JS Project\n\nParent: #6\n\nInclude layout hierarchy, components, tokens, states, interactions, a11y, and a Figma-ready design-spec (HTML only as fallback).\n\n## Tokens\n- `--color-bg`: #0f1419\n- `--color-surface`: #1a222c\n- `--color-text`: #e8eef4\n- `--color-muted`: #9aa8b5\n- `--color-accent`: #3d9a6a\n- `--space-4`: 16px\n- `--space-6`: 40px\n- `--font-display`: \"Source Serif 4\", Georgia, serif\n- `--font-body`: \"IBM Plex Sans\", system-ui, sans-serif\n\n## Accessibility\n- Contrast ≥ 4.5:1; visible focus; keyboard reachable CTAs",
+  "accessibility": [
+    "Contrast ≥ WCAG AA (4.5:1 body text)",
+    "Visible :focus-visible rings",
+    "Do not convey status by color alone",
+    "Keyboard-reachable primary actions"
+  ]
+}
