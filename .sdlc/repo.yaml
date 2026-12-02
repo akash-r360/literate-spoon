@@ -1,0 +1,23 @@
+version: 1
+stack:
+  language: typescript
+  framework: nestjs
+  package_manager: pnpm
+  test_command: "pnpm test"
+  lint_command: "pnpm lint"
+  typecheck_command: "pnpm typecheck"
+  build_command: "pnpm build"
+  coverage_command: "pnpm test -- --coverage"
+paths:
+  src: "apps/"
+  tests: "**/*.test.ts"
+  docs: "docs/"
+gates:
+  require_architecture_review: true
+  require_design_for_ui: true
+  min_coverage_line: 80
+  max_files_changed: 25
+  max_diff_lines: 800
+budgets:
+  per_task_usd: 5
+  per_epic_usd: 25
